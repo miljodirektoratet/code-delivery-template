@@ -95,6 +95,13 @@ The contractor may create other necessary files (such as `.gitignore`, etc.) as 
 - **Input**: Describe which files are required, file formats, and example data. If data is retrieved from external sources, the version, extraction date, and procedure for retrieving the same data must be documented.
 - **Output**: Describe what the scripts generate, e.g. figures, tables, files, or reports.
 
+### Data delivery
+
+Unless otherwise specified, data must be delivered through the Norwegian Environment Agency's data delivery portal ([Dataleveranser](https://dataleveranser.miljodirektoratet.no/sign_in/)).
+
+- **Test data:** Include a small test dataset (mock data) in the repository with the same format and structure as the actual input data, allowing the code to be tested directly.
+- **Folder structure:** Include the expected input and output folder structure in the repository, with test data placed in the appropriate locations. The actual data should be usable without modifying the code.
+
 ## 6. Installation / Execution
 
 - Brief explanation of how to set up the environment and how and in which order the script(s) should be executed.
