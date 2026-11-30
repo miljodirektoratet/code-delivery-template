@@ -24,7 +24,7 @@ Eksempel: "Beregninger av bestandsindekser og flerartsindekser i Norsk hekkefugl
 
 ## 2. Formål / Bakgrunn
 
-- Kort om overvåkingsprogrammet
+- Kort om prosjekt
 - Hvilke metoder som brukes
 - Relevante referanser
 
