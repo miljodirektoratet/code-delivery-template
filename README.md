@@ -1,6 +1,12 @@
-# [Project Name]-[Year]
+# [Project Name]-[Year] (repository-name)
 
-_Please complete this README.md template according to the instructions. Make project-specific adjustments where necessary. Remove all instructions and comments when finished._
+_Please complete this README.md template according to the instructions. Make project-specific adjustments where necessary. Repository names should be short, descriptive, lowercase, and use hyphens (`-`) to separate words. Recommended prefixes (when relevant):_
+
+- _`em-`: Environmental monitoring_
+- _`ec-`: Ecological condition_
+- _`ml-`: Machine learning_
+
+_If none of these apply, use a clear descriptive name without a prefix. Remove all instructions and comments when finished._
 
 - **Norwegian title**: [Project Name]-[Year]
 - **Project owner**: Norwegian Environment Agency (Miljødirektoratet)
@@ -8,12 +14,14 @@ _Please complete this README.md template according to the instructions. Make pro
 - **Delivery date**: [Delivery date]
 - **Download link:** [dataleveranser.miljodirektoratet.no/nedlasting/leveranse-id](https://dataleveranser.miljodirektoratet.no/nedlasting/<leveranse-id>) _Enter the URL to the download page for the delivery in the Dataleveranse application (public deliveries only)._
 
-Brief description of the purpose and content of the repository.
+---
+
+_Brief description of the purpose and content of the repository._
 
 - **English**:
 - **Norwegian**:
 
-Example: "Calculation of population indices and multi-species indices in the Norwegian Breeding Bird Monitoring Programme 2026"
+_Example: "Calculation of population indices and multi-species indices in the Norwegian Breeding Bird Monitoring Programme 2026"_
 
 ## 1. Contributors / Contact
 
@@ -24,9 +32,9 @@ Example: "Calculation of population indices and multi-species indices in the Nor
 
 ## 2. Purpose / Background
 
-- Brief description of the project
-- Methods used
-- Relevant references
+- _Brief description of the project_
+- _Methods used_
+- _Relevant references_
 
 ## 3. Requirements / Dependencies
 
@@ -56,26 +64,26 @@ _Document all requirements necessary to run the analysis and reproduce the resul
   - [Programming language (version ≥ x.x)]
   - _Document all programming languages and versions used (Python, R, SQL, etc.)._
 - **Analysis environment definition:**
-  - All required packages, dependencies, and versions must be specified in an environment file stored in the repository.
-  - The environment file must be sufficient to reproduce the analysis environment without manually installing or specifying packages and versions.
-  - `renv.lock` (_recommended for R_), `pyproject.toml` (_recommended for Python_), `environment.yml`, `pixi.toml`, or `requirements.txt`.
+  - _All required packages, dependencies, and versions must be specified in an environment file stored in the repository._
+  - _The environment file must be sufficient to reproduce the analysis environment without manually installing or specifying packages and versions._
+  - _`renv.lock` (\_recommended for R_), `pyproject.toml` (_recommended for Python_), `environment.yml`, `pixi.toml`, or `requirements.txt`.\_
 
   **R environment:**
-  - We recommend using `renv` to manage packages and dependencies.
-  - Any system dependencies required to build or run packages (e.g. GDAL, PROJ, and GEOS for geospatial packages) must be documented.
-  - If installing system dependencies requires specific commands, we recommend including a script (e.g. `.sh`) documenting the installation steps.
-  - R version must be >4.4.
+  - _We recommend using `renv` to manage packages and dependencies._
+  - _Any system dependencies required to build or run packages (e.g. GDAL, PROJ, and GEOS for geospatial packages) must be documented._
+  - _If installing system dependencies requires specific commands, we recommend including a script (e.g. `.sh`) documenting the installation steps._
+  - _R version must be >4.4._
 
   **Python environment:**
-  - We recommend using `uv` as the package manager and defining the environment in `pyproject.toml`.
-  - If conda support is needed, we recommend using `pixi`.
-  - See [uv-demo](https://github.com/miljodirektoratet/uv-demo) repository for recommended practices for Python development and reproducible environments.
-  - Python version must be >3.11.
+  - _We recommend using `uv` as the package manager and defining the environment in `pyproject.toml`._
+  - _If conda support is needed, we recommend using `pixi`._
+  - _See [uv-demo](https://github.com/miljodirektoratet/uv-demo) repository for recommended practices for Python development and reproducible environments._
+  - _Python version must be >3.11._
 
   **ArcPy environment:**
-  - For analyses using ArcPy, we recommend using the Conda environment provided by ArcGIS Pro.
-  - The environment should be exported to an `environment.yml` file and stored in the repository.
-  - See [gis-utils-public](https://github.com/miljodirektoratet/gis-utils-public) for recommended practices for ArcPy development and reproducible environments.
+  - _For analyses using ArcPy, we recommend using the Conda environment provided by ArcGIS Pro._
+  - _The environment should be exported to an `environment.yml` file and stored in the repository._
+  - _See [gis-utils-public](https://github.com/miljodirektoratet/gis-utils-public) for recommended practices for ArcPy development and reproducible environments._
 
 ## 4. Structure
 
@@ -88,23 +96,23 @@ This repository follows a standard folder structure to make navigation easier.
 - `/docs` - Methodology, reports, documentation.
 - `/outputs` - Results (figures, tables, reports).
 
-The contractor may create other necessary files (such as `.gitignore`, etc.) as needed.
+_The contractor may create other necessary files (such as `.gitignore`, etc.) as needed._
 
 ## 5. Input / Output
 
-- **Input**: Describe which files are required, file formats, and example data. If data is retrieved from external sources, the version, extraction date, and procedure for retrieving the same data must be documented.
-- **Output**: Describe what the scripts generate, e.g. figures, tables, files, or reports.
+- **Input**: _Describe which files are required, file formats, and example data. If data is retrieved from external sources, the version, extraction date, and procedure for retrieving the same data must be documented._
+- **Output**: _Describe what the scripts generate, e.g. figures, tables, files, or reports._
 
 ### Data delivery
 
-Unless otherwise specified, data must be delivered through the Norwegian Environment Agency's data delivery portal ([Dataleveranser](https://dataleveranser.miljodirektoratet.no/sign_in/)).
+_Unless otherwise specified, data must be delivered through the Norwegian Environment Agency's data delivery portal ([Dataleveranser](https://dataleveranser.miljodirektoratet.no/sign_in/))._
 
-- **Test data:** Include a small test dataset (mock data) in the repository with the same format and structure as the actual input data, allowing the code to be tested directly.
-- **Folder structure:** Include the expected input and output folder structure in the repository, with test data placed in the appropriate locations. The actual data should be usable without modifying the code.
+- **Test data:** _Include a small test dataset (mock data) in the repository with the same format and structure as the actual input data, allowing the code to be tested directly._
+- **Folder structure:** _Include the expected input and output folder structure in the repository, with test data placed in the appropriate locations. The actual data should be usable without modifying the code._
 
 ## 6. Installation / Execution
 
-- Brief explanation of how to set up the environment and how and in which order the script(s) should be executed.
+- _Brief explanation of how to set up the environment and how and in which order the script(s) should be executed._
 
 ## 7. License / Rights
 
