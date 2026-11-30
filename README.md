@@ -1,105 +1,105 @@
-# [Prosjektnavn]-[Årstall]
+# [Project Name]-[Year]
 
-_Vennligst fyll ut denne README.md-malen i henhold til instruksjonene. Gjør prosjektspesifikke tilpasninger der det er nødvendig. Fjern alle instruksjoner og kommentarer når du er ferdig._
+_Please complete this README.md template according to the instructions. Make project-specific adjustments where necessary. Remove all instructions and comments when finished._
 
-- **Norsk tittel**: [Prosjektnavn]-[Årstall]
-- **Prosjekteier**: Miljødirektoratet
-- **Oppdragstaker**: [Oppdragstaker]
-- **Leveringsdato**: [Leveringsdato]
-- **Nedlastingslenke:** [dataleveranser.miljodirektoratet.no/nedlasting/leveranse-id](https://dataleveranser.miljodirektoratet.no/nedlasting/<leveranse-id>) _Fyll inn URL til nedlastingssiden for leveransen i Dataleveranse-applikasjonen (kun for offentlige leveranser)._
+- **Norwegian title**: [Project Name]-[Year]
+- **Project owner**: Norwegian Environment Agency (Miljødirektoratet)
+- **Contractor**: [Contractor]
+- **Delivery date**: [Delivery date]
+- **Download link:** [dataleveranser.miljodirektoratet.no/nedlasting/leveranse-id](https://dataleveranser.miljodirektoratet.no/nedlasting/<leveranse-id>) _Enter the URL to the download page for the delivery in the Dataleveranse application (public deliveries only)._
 
-Kort beskrivelse av formål og innhold i repoet.
+Brief description of the purpose and content of the repository.
 
 - **English**:
 - **Norwegian**:
 
-Eksempel: "Beregninger av bestandsindekser og flerartsindekser i Norsk hekkefuglovervåking 2026"
+Example: "Calculation of population indices and multi-species indices in the Norwegian Breeding Bird Monitoring Programme 2026"
 
-## 1. Bidragsytere / Kontakt
+## 1. Contributors / Contact
 
-- **Navn**: [Navn på bidragsyter(e)]
-- **Organisasjon**: [Navn]
-- **Epost**: [e-post]
-- **Eventuelle eksterne samarbeidspartnere:**
+- **Name**: [Name of contributor(s)]
+- **Organisation**: [Name]
+- **Email**: [Email]
+- **Any external collaborators:**
 
-## 2. Formål / Bakgrunn
+## 2. Purpose / Background
 
-- Kort om prosjekt
-- Hvilke metoder som brukes
-- Relevante referanser
+- Brief description of the project
+- Methods used
+- Relevant references
 
-## 3. Forutsetninger / Dependencies
+## 3. Requirements / Dependencies
 
-_Dokumenter alle forutsetninger som kreves for å kjøre analysen og gjenskape resultatene._
+_Document all requirements necessary to run the analysis and reproduce the results._
 
 - **Hardware**:
-  - **OS:** [name, version/build]
-  - **Memory (RAM):** [total GB, speed]
-  - **CPU:** [model, total cores/threads]
-  - **GPU:** [model, VRAM, driver/CUDA]
-  - **Storage:** [type, size]
-  - **Ytelse:** _Gjerne spesifiser forventet kjøretid eller benchmarktester for analysene._
-- **Kjøringsmiljø:**
-  - **Container:** _Dockerfile, docker compose, andre relevante konfigfiler._
-  - **Lokal PC:** _OS og version/build, viktige systemavhengigheter (f.eks. GDAL) og eventuelle andre avhengigheter som kreves av Python-/R-pakker._
-  - **Databricks:** _Databricks Runtime-versjon, eventuelle cluster init-scripts eller policykrav._
-  - **Andre kjøringsmiljø:** _Beskriv relevante konfigurasjoner og systemkrav._
-- **Programvare:**
-  - [Programvare (versjon ≥ x.x)]
-  - _Dokumenter alle nødvendige programvareavhengigheter og versjoner (QGIS, ArcGIS Pro, E-cognition, FME, osv.)_
-- **KI-verktøy:**
-  - [KI-verktøy (modell + versjon ≥ x.x)]
-  - _Dokumenter alle KI-verktøy og versjoner som brukes (ChatGPT, Claude, osv.)_
-  - _Alle relevante instruksjonsfiler (f.eks `AGENTS.md` eller `CLAUDE.md`) legges ved i repoet._
-  - _Beskriv kort hvordan KI-verktøyene er brukt (f.esk. dokumentasjon, analyse, generering av kode)._
-- **Programmeringsspråk:**
-  - [Programmeringsspråk (versjon ≥ x.x)]
-  - _Dokumenter alle programmeringsspråk og versjoner som brukes (Python, R, SQL, osv.)_
-- **Definisjon av analysemiljø:**
-  - Alle nødvendige pakker, avhengigheter og versjoner skal spesifiseres i en miljøfil som er lagret i repoet.
-  - Miljøfilen skal være tilstrekkelig til at analysemiljøet kan gjenskapes uten manuell installasjon eller spesifikasjon av pakker og versjoner.
-  - `renv.lock` (_anbefalt for R_), `pyproject.toml` (_anbefalt for Python_), `environment.yml`, `pixi.toml` eller `requirements.txt`.
+  - **OS:** [Name, version/build]
+  - **Memory (RAM):** [Total GB, speed]
+  - **CPU:** [Model, total cores/threads]
+  - **GPU:** [Model, VRAM, driver/CUDA]
+  - **Storage:** [Type, size]
+  - **Performance:** _Preferably specify expected runtime or benchmark tests for the analyses._
+- **Execution environment:**
+  - **Container:** _Dockerfile, Docker Compose, other relevant configuration files._
+  - **Local PC:** _OS and version/build, important system dependencies (e.g. GDAL), and any other dependencies required by Python/R packages._
+  - **Databricks:** _Databricks Runtime version, any cluster init scripts or policy requirements._
+  - **Other execution environments:** _Describe relevant configurations and system requirements._
+- **Software:**
+  - [Software (version ≥ x.x)]
+  - _Document all required software dependencies and versions (QGIS, ArcGIS Pro, eCognition, FME, etc.)._
+- **AI tools:**
+  - [AI tool (model + version ≥ x.x)]
+  - _Document all AI tools and versions used (ChatGPT, Claude, etc.)_
+  - _All relevant instruction files (e.g., `AGENTS.md` or `CLAUDE.md`) should be included in the repo._
+  - _Briefly describe how the AI tools are used (e.g., documentation, analysis, code generation)._
+- **Programming languages:**
+  - [Programming language (version ≥ x.x)]
+  - _Document all programming languages and versions used (Python, R, SQL, etc.)._
+- **Analysis environment definition:**
+  - All required packages, dependencies, and versions must be specified in an environment file stored in the repository.
+  - The environment file must be sufficient to reproduce the analysis environment without manually installing or specifying packages and versions.
+  - `renv.lock` (_recommended for R_), `pyproject.toml` (_recommended for Python_), `environment.yml`, `pixi.toml`, or `requirements.txt`.
 
-  **R-miljø:**
-  - Vi anbefaler å bruke `renv` for å håndtere pakker og avhengigheter.
-  - Eventuelle systemavhengigheter som kreves for å bygge eller kjøre pakker (f.eks. GDAL, PROJ og GEOS for geospatiale pakker), skal dokumenteres.
-  - Dersom installasjon av systemavhengigheter krever egne kommandoer, anbefaler vi å legge ved et skript (f.eks. `.sh`) som dokumenterer installasjonstrinnene.
-  - R versjon skal være >4.4
+  **R environment:**
+  - We recommend using `renv` to manage packages and dependencies.
+  - Any system dependencies required to build or run packages (e.g. GDAL, PROJ, and GEOS for geospatial packages) must be documented.
+  - If installing system dependencies requires specific commands, we recommend including a script (e.g. `.sh`) documenting the installation steps.
+  - R version must be >4.4.
 
-  **Python-miljø:**
-  - Vi anbefaler å bruke `uv` som pakkebehandler og definere miljøet i `pyproject.toml`.
-  - Dersom conda-støtte er nødvendig, anbefaler vi å bruke `pixi`.
-  - Se [uv-demo](https://github.com/miljodirektoratet/uv-demo)-repoet for anbefalt praksis for Python-utvikling og reproducerbare miljøer.
-  - Python versjon skal være >3.11
+  **Python environment:**
+  - We recommend using `uv` as the package manager and defining the environment in `pyproject.toml`.
+  - If conda support is needed, we recommend using `pixi`.
+  - See [uv-demo](https://github.com/miljodirektoratet/uv-demo) repository for recommended practices for Python development and reproducible environments.
+  - Python version must be >3.11.
 
-  **ArcPy-miljø:**
-  - For analyser som bruker ArcPy, anbefales ArcGIS Pro sitt conda-miljø.
-  - Miljøet bør eksporteres til en `environment.yml`-fil som lagres i repoet.
-  - Se [gis-utils-public](https://github.com/miljodirektoratet/gis-utils-public) for anbefalt praksis for ArcPy-utvikling og reproducerbare miljøer.
+  **ArcPy environment:**
+  - For analyses using ArcPy, we recommend using the Conda environment provided by ArcGIS Pro.
+  - The environment should be exported to an `environment.yml` file and stored in the repository.
+  - See [gis-utils-public](https://github.com/miljodirektoratet/gis-utils-public) for recommended practices for ArcPy development and reproducible environments.
 
-## 4. Struktur
+## 4. Structure
 
-Dette repoet følger en standard mappestruktur for å gjøre det enkelt å navigere
+This repository follows a standard folder structure to make navigation easier.
 
-- _/config_ - Konfigurasjonsfiler, parameterfiler.
-- _/notebooks_ - Python eller Rmd Notebooks
-- _/src_, _/R_, _/sql_ - Alle kodefiler
-- _/data_ - Eksempeldata eller små testfiler (Dersom hensiktsmessig), samt metadata
-- _/docs_ - Metodikk, rapporter, dokumentasjon
-- _/outputs_ - Resultater (figurer, tabeller, rapporter)
+- `/config` - Configuration files, parameter files.
+- `/notebooks` - Python or Rmd notebooks.
+- `/src`, `/R`, `/sql` - All code files.
+- `/data` - Example data or small test files (if appropriate), as well as metadata.
+- `/docs` - Methodology, reports, documentation.
+- `/outputs` - Results (figures, tables, reports).
 
-Oppdragstaker kan opprette andre nødvendige filer (som feks. .gitignore etc.) selv.
+The contractor may create other necessary files (such as `.gitignore`, etc.) as needed.
 
 ## 5. Input / Output
 
-- **Input**: Beskriv hvilke filer som trengs, filformat og eksempeldata. Dersom data hentes fra eksterne kilder, skal versjon, uttrekkstidspunkt og framgangsmåte for å hente ut de samme dataene dokumenteres.
-- **Output**: Beskriv hva skriptene genererer, f.eks. figurer, tabeller, filer eller rapporter
+- **Input**: Describe which files are required, file formats, and example data. If data is retrieved from external sources, the version, extraction date, and procedure for retrieving the same data must be documented.
+- **Output**: Describe what the scripts generate, e.g. figures, tables, files, or reports.
 
-## 6. Installasjon / Kjøring
+## 6. Installation / Execution
 
-- Kort forklaring på hvordan og i hvilke rekkefølge script(ene) kjøres og miljøet settes opp.
+- Brief explanation of how to set up the environment and how and in which order the script(s) should be executed.
 
-## 7. Lisens / Rettigheter
+## 7. License / Rights
 
-Se [**LICENSE**-filen](LICENSE) for mer informasjon.
+See the [**LICENSE** file](LICENSE) for more information.
 ​‌
